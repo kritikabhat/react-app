@@ -1,7 +1,7 @@
 import Resume from './Resume.jsx'
 import { useState } from 'react'
 
-function Introduction({ handleResume, handleGeneralInfo }) {
+function Introduction({ handleResume, handleIntroduction }) {
 
     return (
     <>
@@ -9,7 +9,7 @@ function Introduction({ handleResume, handleGeneralInfo }) {
     <form onSubmit={handleResume}>
         <label>
             Full Name
-            <input type="text" id="fullName" name="fullName" onChange={handleGeneralInfo}/>
+            <input type="text" id="fullName" name="fullName" onChange={handleIntroduction}/>
         </label>
         <label>
             Email

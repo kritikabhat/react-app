@@ -4,25 +4,26 @@ import Resume from './Resume.jsx'
 
 export default function Entry() {
   const [showResume, setShowResume] = useState(false)
-  const initialGeneralInfo = {
+  const initialIntroduction = {
     fullName: "John Smith",
     email: "john.smith@somemail.com",
     phone: "+1 234 567 8901"
   }
-  const [generalInfo, setGeneralInfo] = useState(initialGeneralInfo)
+  const [introduction, setIntroduction] = useState(initialIntroduction)
 
   function handleResume(e) {
     e.preventDefault()
     setShowResume(!showResume)
   }
 
-  function handleGeneralInfo(e) {
+  function handleIntroduction(e) {
     const { name, value } = e.target
-    setGeneralInfo({...generalInfo, [name]: value})
+    setIntroduction({...introduction, [name]: value})
+    console.log(introduction)
   }
 
   return (<>
-    <Introduction handleResume={handleResume} handleGeneralInfo={handleGeneralInfo} />
-    {(showResume) && <Resume />}
+    <Introduction handleResume={handleResume} handleIntroduction={handleIntroduction} />
+    {(showResume) && <Resume introduction={introduction} />}
   </>)
 }
