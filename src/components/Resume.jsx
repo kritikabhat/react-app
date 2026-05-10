@@ -1,10 +1,9 @@
 function Degree({i, schoolName, degreeName, gradYear}) {    
     return (
         <div id={i}>
-            <p>School Name: {schoolName}</p>
-            <p>Degree Name: {degreeName}</p>
-            <p>Graduation Year: {gradYear}</p>
-            <button type="button">Edit</button>
+            <p>School Name: <span>{schoolName}</span></p>
+            <p>Degree Name: <span>{degreeName}</span></p>
+            <p>Graduation Year: <span>{gradYear}</span></p>
         </div>
     )
 }
