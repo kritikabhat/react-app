@@ -14,7 +14,7 @@ function Education({ showHideBtnText, handleResume, handleEducation, handleAdd }
     return (
     <>
     <h2>Enter Education:</h2>
-    <form onSubmit={handleResume}>
+    <form>
         <label>
             School Name
             <input type="text" id="schoolName" name="schoolName" onChange={handleEducation}/>
@@ -28,7 +28,7 @@ function Education({ showHideBtnText, handleResume, handleEducation, handleAdd }
             <input type="number" id="gradYear" name="gradYear" onChange={handleEducation} />
         </label>
         <button type="button" onClick={handleAdd}>Add</button>
-        <button type="submit">
+        <button type="button" onClick={handleResume}>
             { showHideBtnText === false ? "Show Resume" : "Hide Resume" }
         </button>
     </form>
