@@ -42,9 +42,10 @@ export default function Entry() {
     }
   }
 
+  /* 
   console.log("key outside " + degreeKey)
   console.log("Current education: ")
-  console.log(education)
+  console.log(education) */
   
   function handleAdd(e) {
     // resetForm()
@@ -57,6 +58,6 @@ export default function Entry() {
   return (<>
     <Introduction handleIntroduction={handleIntroduction} />
     <Education showHideBtnText={showResume} handleResume={handleResume} handleEducation={handleEducation} handleAdd={handleAdd} />
-    {(showResume) && <Resume degreeKey={degreeKey} introduction={introduction} education={education} />}
+    {(showResume) && <Resume introduction={introduction} education={education} />}
   </>)
 }
